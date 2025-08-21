@@ -9,5 +9,8 @@
         @endif
     </head>
     <h1 class="text-red-500">dashboard</h1>
-    <a href="{{ route('welcome')}}" class="text-blue-500 bg-red-500">welcome</a>
+    <div>
+        <a href="{{ route('welcome')}}" class="text-blue-500 bg-red-500">welcome</a>
+    </div>
+    <a href="{{ route('products.index')}}" class="text-blue-500 bg-green-500">products</a>
 </html>
